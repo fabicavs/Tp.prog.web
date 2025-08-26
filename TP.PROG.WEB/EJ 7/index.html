@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 7 </title>
+</head>
+<body>
+ <h1>Ejercicio 7</h1> <!--crear dos campos de texto "contraseña y confirmar contraseña"
+                     y verificar si son iguales o no y confirmar que tengan mas de 8 carcateres-->
+
+    <input type="password" id="contraseña" placeholder="Ingrese su contraseña">
+    <input type="password" id="confirmarContraseña" placeholder="Confirme su contraseña">
+    <button onclick="verificar()">Verificar</button>
+
+<script>
+function verificar() {
+  let cont1 = document.getElementById("contraseña").value;
+  let cont2 = document.getElementById("confirmarContraseña").value;
+
+  if (cont1.length < 8) {
+    alert("La contraseña debe tener al menos 8 caracteres");
+  } else if (cont1 !== cont2) {
+    alert("Las contraseñas no coinciden");
+  } else {
+    alert("Contraseña válida");
+  }
+}
+</script>
+
+</body>
+
+</html>

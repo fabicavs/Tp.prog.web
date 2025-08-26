@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 6 </title>
+</head>
+<body>
+    
+<H1>Ejercicio 6 </H1>  <!--Pide al usuario dos números. El programa debe compararlos y decir
+                        si el primer número es mayor, menor o igual que el segundo.-->
+
+<p>Ingrese dos números:</p>
+<p>Primer número: <input type="text" id="n1" value="0
+"></p>
+<p>Segundo número: <input type="text" id="n2" value="0"></p>
+<button onclick="comparar()">Comparar</button>
+<p id="salida"></p>
+
+                        
+<script>
+    
+    function comparar() {
+    const v1 = document.getElementById('n1').value.trim();
+    const v2 = document.getElementById('n2').value.trim();
+    const num1 = parseFloat(v1);
+    const num2 = parseFloat(v2);
+
+    if (isNaN(num1) || isNaN(num2)) {
+    document.getElementById('salida').textContent = 'Ingresá dos números válidos.';
+    return;
+    }
+
+    if (num1 > num2) {
+    document.getElementById('salida').textContent = 'El primer número (' + num1 + ') es MAYOR que el segundo (' + num2 + ').';
+    }   
+    else if (num1 < num2) {
+    document.getElementById('salida').textContent = 'El primer número (' + num1 + ') es MENOR que el segundo (' + num2 + ').';
+    }   else {
+    document.getElementById('salida').textContent = 'Ambos números son IGUALES.';
+    }
+    }
+
+</script>
+
+</body>
+</html>

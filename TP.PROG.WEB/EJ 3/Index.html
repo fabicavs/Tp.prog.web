@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+</head>
+<body>
+    <H1>Ejercicio 3</H1> <!--Crear dos campos de texto para ingresar numeros y un boton para sumarlos y mostrar resultado .-->
+     
+    <Input id="num1" type="text" placeholder="Ingrese un numero">
+    <Input id="num2" type="text" placeholder="Ingrese otro numero">
+    <Button onclick="sumar()">Sumar</Button>
+    <p id="resultado"></p>
+
+    <script> 
+
+    function sumar () {
+        
+        let numero1 = parseFloat(document.getElementById("num1").value);
+        let numero2 = parseFloat(document.getElementById("num2").value);
+        let suma = numero1 + numero2;
+        document.getElementById("resultado").innerText = "El resultado es: " + suma;
+    }  
+
+    </script>
+
+</body>
+</html>

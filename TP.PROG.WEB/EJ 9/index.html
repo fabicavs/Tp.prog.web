@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 9</title>
+</head>
+<body>
+    <h1>Ejercicio 9</h1> <!--Crea un botón que, cada vez que se presiona, 
+                        incremente un contador y muestre en pantalla el número total de clics realizados.-->
+    <button onclick="contar()">Haz clic aquí</button>
+    <p id="resultado">Número de clics: 0</p>
+
+<script>
+    let contador = 0;
+
+      function contar() {
+        contador = contador + 1;
+           document.getElementById("resultado").innerText = "Número de clics: " + contador;
+  }
+</script>
+
+</body>
+</html>

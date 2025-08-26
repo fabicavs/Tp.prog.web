@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4 </title>
+</head>
+<body>
+
+    <h1>Ejercicio 4</h1> <!--Campo de texto y funcion de detectar si es +18-->
+    
+<input type="text" id="edad" placeholder="Ingrese su edad">
+<button onclick="verificarEdad()">Verificar</button>
+<p id="mensaje"></p>
+
+<script>
+
+    function verificarEdad(){
+        let edad = parseInt(document.getElementById("edad").value);
+         
+        if (isNaN(edad)) {
+      document.getElementById("mensaje").innerText = "Por favor, ingresa un número válido.";
+      return;
+     }
+
+        if (edad >=18) {
+            document.getElementById("mensaje").innerText = "Puedes continuar en el sitio.";
+        } else {
+            document.getElementById("mensaje").innerText = "Contenido no apto para menores de edad.";
+        }
+    };
+
+</script>
+
+</body>
+</html>

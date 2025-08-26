@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 8 </title>
+</head>
+
+<body>
+    <h1>Ejercicio 8</h1> <!--Pide al usuario un número. Al presionar un botón, el programa debe 
+                        generar y mostrar la tabla de multiplicar de ese número, del 1 al 20 
+                        (saltando de 2, es decir, mostrar 0x..2x...4x...6x...etc.)--->
+     <button onclick="calculo()">Calcular</button>
+<script>
+    let numero = parseFloat(prompt("Ingrese un número: "));
+
+        function calculo() {
+          let tabla = "La tabla del " + numero + " es:\n";
+          for (let i = 0; i <= 20; i += 2) {
+            tabla += numero + "x" + i + "=" + (numero * i) + "\n";
+          }
+          alert(tabla);
+        }
+
+</script>
+</body>
+</html>

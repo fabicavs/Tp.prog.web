@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+</head>
+<body>
+   
+    <h1>Ejercicio 2</h1>     
+    <!--Campo de texto para ingresar nombre y boton que al ser presionado saluda al nombre ingresado-->
+
+
+<input id="nombre" type="text" placeholder="Ingrese su nombre">
+<button onclick="saludar()">Saludar</button>
+<p id="saludo"></p>
+
+<script>
+    function saludar() {
+       document.getElementById("saludo").innerText = "Hola " + document.getElementById("nombre").value;
+    }
+
+</script>
+</body>
+</html>
